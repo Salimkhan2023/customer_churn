@@ -1,0 +1,36 @@
+{
+  "best_model": "HGB",
+  "train_window": 2,
+  "params": {
+    "clf__learning_rate": 0.05,
+    "clf__max_depth": null,
+    "clf__max_iter": 200
+  },
+  "feature_count": 18,
+  "test_months": [
+    "2025-01",
+    "2025-02"
+  ],
+  "metrics": {
+    "accuracy": 0.9787234042553191,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666,
+    "auc": 0.9891304347826088,
+    "average_precision": 0.5,
+    "tn": 45,
+    "fp": 1,
+    "fn": 0,
+    "tp": 1
+  },
+  "artifacts": {
+    "selection_summary_csv": "logs\\model_selection_summary.csv",
+    "test_predictions_csv": "outputs\\test_predictions.csv",
+    "confusion_matrix_csv": "logs\\confusion_matrix_test.csv",
+    "confusion_matrix_by_month_csv": "logs\\confusion_matrix_by_month.csv",
+    "roc_png": "logs\\roc_curve_test.png",
+    "pr_png": "logs\\pr_curve_test.png",
+    "confusion_heatmap_png": "logs\\confusion_matrix_heatmap.png",
+    "model_path": "models\\best_model.joblib"
+  }
+}
